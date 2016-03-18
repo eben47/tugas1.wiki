@@ -21,8 +21,11 @@ Menurut saya akan ada computer yang mampu melewatinya karne sekarang banyak perc
  
 3.       Halangan apa saja yang menurut anda menghambat perkembangan komputer untuk melewati Tes Turing?
 Menurut say acara pandang (sifat) manusia yang berbeda beda membuat   sebuah computer tidak mampu mengetahui apa yang akan dan apa yang ingin dilakukan oleh manusia.
-                                           Istilah istilah dalam AI
+
+                                           **Istilah istilah dalam AI**
+
 a.          Pengolahan Bahasa alami
+
 user dapat berkomunikasi dengan komputer menggunakan bahasa sehari-hari, misal bahasa Inggris, bahasa Indonesia, bahasa Jepang, dll, contoh :
 Untuk menghapus semua file, pengguna cukup memberikan perintah ”komputer, tolong hapus semua file!”
 Sebuah sistem akan mendapat mentranslasikan sebuah perintah bahasa formal itu menjadi sebuah perintah bahasa yang akan dipahami oleh sebuah komputer itu sendiri, yakni ”Delete *.* <ENTER>”.
@@ -31,17 +34,21 @@ Translator bahasa inggris ke bahasa indonesia begitu juga sebaliknya,dll. Sistem
  
  
 b.      Knownlage Representation
+
 merupakan kelanjutan dari proses akuisisi pengetahuan. Setelah pengetahuan berhasil disarikan dari pakar, maka selanjutnya yang dilakukan adalah merepresentasikan bentuk-bentuk pengetahuan tersebut menjadi bentuk yang dikenali oleh sistem (komputer). Representasi pengetahuan dimaksudkan untuk menangkap sifat-sifat penting suatu pengetahuan agar dapat diakses dan digunakan dalam metode pemecahan masalah. Bahasa representasi haruslah mampu membuat seorang pemrogram mengekspresikan pengetahuan yang diperlukan untuk mendapatkan solusi permasalahan.
  
 c.       Automated Reasoning
+
 Penalaran otomatis merupakan bidang ilmu komputer dan logika matematika didedikasikan untuk memahami berbagai aspek penalaran. Contoh :
 untuk membuktikan teorema, memecahkan teka-teki, sirkuit desain, verifikasi atau mensintesis program computer
  
 d.      Machine Learning
+
 sebuah studi yang mempelajari cara untuk memprogram sebuah komputer untuk belajar. Ada 4 kategori besar dimana sebuah aplikasi sulit untuk dibuat. Pertama, bila tidak ada manusia yang menguasai bidang tersebut. Kedua, bila ada manusia yang menguasai hal tersebut namun ia tidak mampu untuk menjelaskannya. Ketiga, adalah saat keadaan dapat berubah dengan cepat. Keempat, bila aplikasi harus dibuat berbeda untuk masing- masing pengguna. Contoh :
 Manfaat Machine Learning dalam kehidupan sehari-hari yaitu speech recognition, fingerprint recognition atau handwriting recognition.
  
 e.      Computer Vision
+
 merupakan  salah satu cabang ilmu pengetahuan yang mempelajari bagaimana komputer dapat mengenali obyek yang diamati/ diobservasi. Cabang ilmu ini bersama Intelijensia Semu (Artificial Intelligence) akan mampu menghasilkan sistem intelijen visual (Visual Intelligence System). Contoh :
 1. Robotic – navigation and control
 2. Medical Image Analysis – measurement and interpretation of many types of   image
@@ -51,6 +58,7 @@ merupakan  salah satu cabang ilmu pengetahuan yang mempelajari bagaimana kompute
 6. Psychology, AI – exploring representation and computation in natural vision
  
 f.        Robotika
+
 suatu algorithma (yang dipandang) cerdas yang diprogramkan ke dalam kontroler robot. Pengertian cerdas di sini sangat relatif, karena tergantung dari sisi mana sesorang memandang.
 Cotoh : robot Asimo, robot Honda.
  
