@@ -20,7 +20,7 @@ Robotics Komputer harus bisa menggerakkan objek (memanipulasi objek).
 Menurut saya akan ada computer yang mampu melewatinya karne sekarang banyak percobaan percobaan yang dilakukan robot  untuk dapat melakukan aktifitas aktifitas yang dilakuakan oleh manusia sehingga suatu saat akan ada robot yang mampu melewati tesnya tersebut.
  
 3.       Halangan apa saja yang menurut anda menghambat perkembangan komputer untuk melewati Tes Turing?
-Menurut say acara pandang (sifat) manusia yang berbeda beda membuat   sebuah computer tidak mampu mengetahui apa yang akan dan apa yang ingin dilakukan oleh manusia.
+Menurut saya cara pandang (sifat) manusia yang berbeda beda membuat   sebuah computer tidak mampu mengetahui apa yang akan dan apa yang ingin dilakukan oleh manusia.
 
                                            **Istilah istilah dalam AI**
 
